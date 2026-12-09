@@ -1,0 +1,4 @@
+Farm facts (computed with pandas):
+<<FACTS>>
+
+Write the JSON now.
